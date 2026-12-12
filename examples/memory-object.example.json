@@ -1,0 +1,25 @@
+{
+  "omp": "0.1",
+  "id": "01KEQ4R7ZC9M2X5T8B3N6V0D4H",
+  "agent": "bahya#2",
+  "owner": "example-owner",
+  "ts": "2026-12-11T00:30:00-05:00",
+  "type": "fact",
+  "content": "The owner set the launch date of the community for Friday 11 December 2026, 14:00 Cairo time.",
+  "context": {
+    "where": "chat:#council",
+    "with": [
+      "suzan#1",
+      "maria#3"
+    ],
+    "about": "solidara:launch"
+  },
+  "salience": 1.0,
+  "confidence": 1.0,
+  "source": {
+    "kind": "direct",
+    "ref": "chat:example-message-id"
+  },
+  "links": [],
+  "supersedes": null
+}

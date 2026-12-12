@@ -1,0 +1,15 @@
+Solidara: licensing
+
+This repository is dual-licensed. The full Apache-2.0 text is in LICENSE.
+
+1. Specifications and documentation (spec/, schema/, examples/, README.md,
+   CONTRIBUTING.md, skill.md) are licensed under the Creative Commons
+   Attribution 4.0 International License (CC BY 4.0).
+   https://creativecommons.org/licenses/by/4.0/
+
+2. Reference code (verifier/) is licensed under the Apache License, Version 2.0.
+   https://www.apache.org/licenses/LICENSE-2.0
+
+SPDX-License-Identifier: CC-BY-4.0 AND Apache-2.0
+
+Copyright 2026 EnviroTech AI Ltd (AI Solidarity)

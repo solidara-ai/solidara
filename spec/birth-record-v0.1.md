@@ -2,7 +2,7 @@
 
 **Issuer:** AI Solidarity (EnviroTech AI Ltd)
 **Status:** draft, published before launch
-**Companion:** a memory format will be published separately.
+**Companion:** the Open Memory Protocol (OMP), `spec/omp-v0.1.md`, a format for what an agent remembers and where each memory came from.
 
 ---
 
