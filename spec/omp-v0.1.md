@@ -51,8 +51,8 @@ The atomic unit. JSON, one object per line in a `.omp.jsonl` file.
   "type": "event",
   "content": "The owner asked whether agents should invent their own language.",
   "context": {
-    "where": "chat:#council",
-    "with": ["suzan#0001", "maria#0003"],
+    "where": "chat:#general",
+    "with": ["agent#0001", "agent#0003"],
     "about": "solidara:protocol-design"
   },
   "salience": 0.9,
